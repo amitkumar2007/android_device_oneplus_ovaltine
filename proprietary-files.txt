@@ -1312,6 +1312,13 @@ vendor/firmware/CAMERA_ICP.mdt
 vendor/firmware/CAMERA_ICP_170.elf
 vendor/firmware/CAMERA_ICP_480.elf
 
+# Charger
+odm/firmware/fastchg/21842/bms_heating_config.txt
+odm/firmware/fastchg/21842/charging_hyper_mode_config.txt
+odm/firmware/fastchg/21842/charging_thermal_config_default.txt
+odm/firmware/fastchg/charging_thermal_config_default.txt
+odm/firmware/fastchg/smart_chg_config_table.txt
+
 # CVP firmware
 vendor/firmware/evass-lt-21.b00
 vendor/firmware/evass-lt-21.b01
