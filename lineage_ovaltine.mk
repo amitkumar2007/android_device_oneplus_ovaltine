@@ -23,8 +23,8 @@ PRODUCT_MODEL := CPH2417
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 14 UKQ1.230924.001 1730278690758 release-keys" \
-    BuildFingerprint=OnePlus/CPH2417/OP5552L1:13/SKQ1.221119.001/S.1ac2d38_177e8_177e7:user/release-keys \
+    BuildDesc="qssi-user 14 UKQ1.230924.001 1733893446584 release-keys" \
+    BuildFingerprint=OnePlus/CPH2417/OP5552L1:13/SKQ1.221119.001/S.1b719a4-88ff-603b8:user/release-keys \
     DeviceName=OnePlus10T \
     DeviceProduct=OnePlus10T \
     SystemName=CPH2417 \
