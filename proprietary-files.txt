@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus 10T (CPH2415_11.F.66).
+## are from OnePlus 10T (CPH2413_11_A.01).
 
 # ACDB
 odm/etc/acdbdata/Audio_Parameter_Version.txt
@@ -47,9 +47,6 @@ odm/lib/rfsa/adsp/libvdsuperphoto_skel.so
 odm/lib64/lib_lvacfs.so
 odm/lib64/liblvacfs_wrapper.so
 
-# Audio firmware
-odm/firmware/tfa98xx.cnt
-
 # Audio LVACFS params
 odm/etc/lvacfs_params/2mic/LVACFS_Calibration360_2mic.dat
 odm/etc/lvacfs_params/2mic/LVACFS_Configuration.txt
@@ -77,6 +74,66 @@ odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID6_MIC_Fast.txt
 odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID7_MIC_Interview.txt
 odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID8_MIC_Unprocess.txt
 odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID9_MIC_Voice.txt
+
+# Audio firmware
+odm/firmware/tfa98xx.cnt
+
+# CVP firmware
+vendor/firmware/evass-lt-21.b00
+vendor/firmware/evass-lt-21.b01
+vendor/firmware/evass-lt-21.b02
+vendor/firmware/evass-lt-21.b03
+vendor/firmware/evass-lt-21.b04
+vendor/firmware/evass-lt-21.b05
+vendor/firmware/evass-lt-21.b06
+vendor/firmware/evass-lt-21.b07
+vendor/firmware/evass-lt-21.b08
+vendor/firmware/evass-lt-21.b09
+vendor/firmware/evass-lt-21.b10
+vendor/firmware/evass-lt-21.b11
+vendor/firmware/evass-lt-21.b12
+vendor/firmware/evass-lt-21.b13
+vendor/firmware/evass-lt-21.b14
+vendor/firmware/evass-lt-21.b15
+vendor/firmware/evass-lt-21.b16
+vendor/firmware/evass-lt-21.b17
+vendor/firmware/evass-lt-21.b18
+vendor/firmware/evass-lt-21.b19
+vendor/firmware/evass-lt-21.mbn
+vendor/firmware/evass-lt-21.mdt
+vendor/firmware/evass.b00
+vendor/firmware/evass.b01
+vendor/firmware/evass.b02
+vendor/firmware/evass.b03
+vendor/firmware/evass.b04
+vendor/firmware/evass.b05
+vendor/firmware/evass.b06
+vendor/firmware/evass.b07
+vendor/firmware/evass.b08
+vendor/firmware/evass.b09
+vendor/firmware/evass.b10
+vendor/firmware/evass.b11
+vendor/firmware/evass.b12
+vendor/firmware/evass.b13
+vendor/firmware/evass.b14
+vendor/firmware/evass.b15
+vendor/firmware/evass.b16
+vendor/firmware/evass.b17
+vendor/firmware/evass.b18
+vendor/firmware/evass.b19
+vendor/firmware/evass.mbn
+vendor/firmware/evass.mdt
+vendor/firmware/evautil64.b00
+vendor/firmware/evautil64.b01
+vendor/firmware/evautil64.b02
+vendor/firmware/evautil64.b03
+vendor/firmware/evautil64.b04
+vendor/firmware/evautil64.b05
+vendor/firmware/evautil64.b06
+vendor/firmware/evautil64.b07
+vendor/firmware/evautil64.b08
+vendor/firmware/evautil64.mdt
+vendor/firmware/gmu_gen70000.bin
 
 # Camera
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
@@ -977,12 +1034,12 @@ odm/lib64/libarcsoft_dualcam_refocus_preview.so
 odm/lib64/libarcsoft_dualcam_refocus_uw.so
 odm/lib64/libarcsoft_eis_wrapper.so
 odm/lib64/libarcsoft_hdr_couple_api.so
-odm/lib64/libarcsoft_hdr_denoise_api.so;FIX_SONAME
+odm/lib64/libarcsoft_hdr_denoise_api.so
 odm/lib64/libarcsoft_hdrplus_hvx_stub.so
 odm/lib64/libarcsoft_high_dynamic_range.so
 odm/lib64/libarcsoft_high_dynamic_range_couple.so
 odm/lib64/libarcsoft_high_dynamic_range_couple_v4.so
-odm/lib64/libarcsoft_high_dynamic_range_v4.so;DISABLE_CHECKELF
+odm/lib64/libarcsoft_high_dynamic_range_v4.so
 odm/lib64/libarcsoft_lensstaindetection.so
 odm/lib64/libarcsoft_long_exposure_capture.so;FIX_SONAME
 odm/lib64/libarcsoft_long_exposure_preview.so;FIX_SONAME
@@ -1000,15 +1057,13 @@ odm/lib64/libarcsoft_smart_denoise_v4.so
 odm/lib64/libarcsoft_super_night_raw.so
 odm/lib64/libarcsoft_triple_sat.so;DISABLE_CHECKELF
 odm/lib64/libarcsoft_triple_zoomtranslator.so;DISABLE_CHECKELF
-odm/lib64/libarcsoft_turbo_fusion_raw_grf.so;FIX_SONAME
+odm/lib64/libarcsoft_turbo_fusion_raw_grf.so
 odm/lib64/libarcsoft_turbo_fusion_raw_portrait_super_night.so
 odm/lib64/libarcsoft_turbo_fusion_raw_super_night.so
 odm/lib64/libarcsoft_ultra_high_dynamic_range.so
 odm/lib64/libarcsoft_videoautozoom.so;FIX_SONAME
 odm/lib64/libcalculator.so
 odm/lib64/libcalculator_htp.so
-odm/lib64/libcdm_metrics_protos.so
-odm/lib64/libcdm_protos.so
 odm/lib64/libcreatebin.so
 odm/lib64/libcustomer_halalgovisual.so
 odm/lib64/libcvface_api.so
@@ -1017,6 +1072,7 @@ odm/lib64/libdualcam_optical_zoom_control.so
 odm/lib64/libdualcam_video_optical_zoom.so
 odm/lib64/libeffect_custom.so
 odm/lib64/libexif-jpeg-aps.so
+odm/lib64/libextendfile.so
 odm/lib64/libextensionlayer.so
 odm/lib64/libhwconfigurationutil.so
 odm/lib64/libhyperlapse.so
@@ -1319,63 +1375,6 @@ odm/firmware/fastchg/21842/charging_thermal_config_default.txt
 odm/firmware/fastchg/charging_thermal_config_default.txt
 odm/firmware/fastchg/smart_chg_config_table.txt
 
-# CVP firmware
-vendor/firmware/evass-lt-21.b00
-vendor/firmware/evass-lt-21.b01
-vendor/firmware/evass-lt-21.b02
-vendor/firmware/evass-lt-21.b03
-vendor/firmware/evass-lt-21.b04
-vendor/firmware/evass-lt-21.b05
-vendor/firmware/evass-lt-21.b06
-vendor/firmware/evass-lt-21.b07
-vendor/firmware/evass-lt-21.b08
-vendor/firmware/evass-lt-21.b09
-vendor/firmware/evass-lt-21.b10
-vendor/firmware/evass-lt-21.b11
-vendor/firmware/evass-lt-21.b12
-vendor/firmware/evass-lt-21.b13
-vendor/firmware/evass-lt-21.b14
-vendor/firmware/evass-lt-21.b15
-vendor/firmware/evass-lt-21.b16
-vendor/firmware/evass-lt-21.b17
-vendor/firmware/evass-lt-21.b18
-vendor/firmware/evass-lt-21.b19
-vendor/firmware/evass-lt-21.mbn
-vendor/firmware/evass-lt-21.mdt
-vendor/firmware/evass.b00
-vendor/firmware/evass.b01
-vendor/firmware/evass.b02
-vendor/firmware/evass.b03
-vendor/firmware/evass.b04
-vendor/firmware/evass.b05
-vendor/firmware/evass.b06
-vendor/firmware/evass.b07
-vendor/firmware/evass.b08
-vendor/firmware/evass.b09
-vendor/firmware/evass.b10
-vendor/firmware/evass.b11
-vendor/firmware/evass.b12
-vendor/firmware/evass.b13
-vendor/firmware/evass.b14
-vendor/firmware/evass.b15
-vendor/firmware/evass.b16
-vendor/firmware/evass.b17
-vendor/firmware/evass.b18
-vendor/firmware/evass.b19
-vendor/firmware/evass.mbn
-vendor/firmware/evass.mdt
-vendor/firmware/evautil64.b00
-vendor/firmware/evautil64.b01
-vendor/firmware/evautil64.b02
-vendor/firmware/evautil64.b03
-vendor/firmware/evautil64.b04
-vendor/firmware/evautil64.b05
-vendor/firmware/evautil64.b06
-vendor/firmware/evautil64.b07
-vendor/firmware/evautil64.b08
-vendor/firmware/evautil64.mdt
-vendor/firmware/gmu_gen70000.bin
-
 # Display calibration data
 vendor/etc/display/qdcm_calib_data_boe_rm692e5_dsc_cmd_mode_panel.json
 vendor/etc/ltm_config_boe_rm692e5_dsc_cmd_mode_panel.xml
@@ -1459,3 +1458,4 @@ odm/etc/wifi/bdwlang.b0c;SYMLINK=odm/etc/wifi/qca6490/bdwlang.b0c
 odm/etc/wifi/bdwlang.b0e;SYMLINK=odm/etc/wifi/qca6490/bdwlang.b0e
 odm/etc/wifi/bdwlang.elf;SYMLINK=odm/etc/wifi/qca6490/bdwlang.elf
 odm/etc/wifi/regdb.bin
+
