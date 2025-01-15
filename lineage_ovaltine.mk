@@ -23,6 +23,10 @@ PRODUCT_MODEL := CPH2415
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
+UPDATER_URI ?= https://gitlab.com/lordsheapshyt/lineage/-/raw/master/ota/ovaltine.json
+PRODUCT_SYSTEM_PROPERTIES += \
+    lineage.updater.uri=$(UPDATER_URI)
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="qssi-user 15 AP3A.240617.008 1763899742269 release-keys" \
     BuildFingerprint=OnePlus/CPH2415/OP5552L1:15/AP3A.240617.008/S.2122e42-d896-1:user/release-keys \
