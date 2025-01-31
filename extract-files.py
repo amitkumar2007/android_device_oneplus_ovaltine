@@ -20,7 +20,6 @@ from extract_utils.main import (
 namespace_imports = [
     "hardware/oplus",
     "hardware/qcom-caf/sm8450",
-    "hardware/qcom-caf/sm8450/audio/agm/ipc/HwBinders/legacy",
     "vendor/oneplus/sm8450-common",
     "vendor/qcom/opensource/commonsys-intf/display",
 ]
@@ -31,7 +30,6 @@ def lib_fixup_odm_suffix(lib: str, partition: str, *args, **kwargs):
 
 lib_fixups.update({
     ("vendor.qti.hardware.pal@1.0-impl",): lib_fixup_odm_suffix,
-    ("libagmclient",): lib_fixup_remove,
 })
 
 blob_fixups: blob_fixups_user_type = {
