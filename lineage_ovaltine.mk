@@ -28,8 +28,8 @@ PRODUCT_SYSTEM_PROPERTIES += \
     lineage.updater.uri=$(UPDATER_URI)
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 15 AP3A.240617.008 1735143984661 release-keys" \
-    BuildFingerprint=OnePlus/CPH2417/OP5552L1:14/UP1A.230620.001/S.12f867c_2_1:user/release-keys \
+    BuildDesc="qssi-user 15 AP3A.240617.008 1739112128374 release-keys" \
+    BuildFingerprint=OnePlus/CPH2417/OP5552L1:13/SKQ1.221119.001/S.1c7164e-38952_3dec:user/release-keys \
     DeviceName=OP5552L1 \
     DeviceProduct=CPH2417 \
     SystemName=OP5552L1 \
